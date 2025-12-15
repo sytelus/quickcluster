@@ -1,0 +1,49 @@
+name: Bug report
+description: Report a bug or regression
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report an issue.
+  - type: input
+    id: script
+    attributes:
+      label: Script / entrypoint
+      description: Which script did you run?
+      placeholder: opus4p5.py
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Include errors, stack traces, and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Minimal steps/config to reproduce the problem.
+      placeholder: |
+        1. Create venv
+        2. pip install -r requirements.txt
+        3. python opus4p5.py
+    validations:
+      required: false
+  - type: input
+    id: python
+    attributes:
+      label: Python version
+      placeholder: "3.11.7"
+    validations:
+      required: false
+  - type: input
+    id: os
+    attributes:
+      label: OS
+      placeholder: "Ubuntu 22.04 / macOS 14 / Windows 11"
+    validations:
+      required: false
+
